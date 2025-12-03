@@ -1,0 +1,17 @@
+{
+    "musteriler": [
+        {
+            "id": 2,
+            "name": "Ergün atalay",
+            "contact": "",
+            "keywords": [
+                "Ergün Atalay",
+                "Sayın atalay",
+                "ergün atalay",
+                "ATALAY",
+                "ERGÜN ATALAY"
+            ],
+            "is_vip": true
+        }
+    ]
+}

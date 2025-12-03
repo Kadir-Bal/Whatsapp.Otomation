@@ -1,0 +1,28 @@
+{
+  "timestamp": "2025-11-22T15:18:04.637979",
+  "source": "https://www.gazeteoku.com/gazeteler/2025-11-22/milli-gazete-gazetesi-manseti",
+  "matches": [
+    {
+      "customer": {
+        "id": 4,
+        "name": "VIP Müşteri",
+        "keywords": [
+          "imralı",
+          "terör",
+          "siyaset"
+        ],
+        "contact": "vip@example.com"
+      },
+      "matches": [
+        {
+          "keyword": "imralı",
+          "context": "rdiği ve bu haftaki grup toplantısında adeta rest çektiği İmralı ziyaretini oyladı.\nKapalı oturumda "
+        },
+        {
+          "keyword": "terör",
+          "context": "dik ama çok gelişiyoruz\nBU BİR SLOGAN DEĞİL\nar ae\nTerorsüz Turkiye süreci kapsamında Meclis çalışmal"
+        }
+      ]
+    }
+  ]
+}
